@@ -1,0 +1,2 @@
+n_splits,optuna_trials,max_train_rows_used,best_optuna_cv_auc,final_oof_roc_auc,final_oof_average_precision,threshold_for_error_analysis,fold_auc_mean,fold_auc_std
+5,3,,0.7857981227940819,0.7860178670587563,0.28103521537540416,0.47573943280277264,0.7860475813301286,0.004778367964610532

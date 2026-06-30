@@ -1,0 +1,7 @@
+source_table,feature_count,nonzero_importance_feature_count,max_importance,best_importance_rank,top_feature
+application,255,200,713.6,1,CREDIT_TERM
+installments_payments,42,41,262.8,6,INST_AMT_PAYMENT_min
+bureau_and_bureau_balance,256,186,203.0,11,BUREAU_DAYS_CREDIT_max
+POS_CASH_balance,54,44,181.4,15,POS_CNT_INSTALMENT_FUTURE_mean
+previous_application,410,319,151.8,18,PREV_CNT_PAYMENT_mean
+credit_card_balance,140,117,94.2,36,CC_CNT_DRAWINGS_ATM_CURRENT_mean

@@ -1,0 +1,2 @@
+objective,n_estimators,learning_rate,num_leaves,max_depth,min_child_samples,subsample,colsample_bytree,reg_alpha,reg_lambda,scale_pos_weight,random_state,n_jobs,verbosity,best_cv_auc
+binary,591,0.024551906485604635,39,7,29,0.8430179407605753,0.6267358556592812,3.850031979199519e-08,6.6928770111304505,11.387150050352467,42,-1,-1,0.7857981227940819

@@ -1,0 +1,2 @@
+universe_source,requested_ticker_count,usable_stock_count,individual_asset_regression_rows,carhart_regression_asset_count,momentum_signal_rows,momentum_factor_observations,max_tickers_cap_used,constructed_factor_carhart_r_squared
+local file: data/raw/sp500_tickers.csv,503,465,1860,465,45008,2033,,0.7959221917397072

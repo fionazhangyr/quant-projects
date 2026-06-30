@@ -1,0 +1,2 @@
+hac_maxlags,models,asset_count,test_count,raw_5pct_alpha_count_hac,bh_10pct_alpha_count_hac,min_hac_alpha_pvalue,min_hac_alpha_qvalue_bh,lag_choice_note
+5,"CAPM,FF3,FF5",12,36,2,0,0.018181370463083924,0.30743469856968275,Daily returns use HAC maxlags=5 as a simple one-trading-week Newey-West lag choice.

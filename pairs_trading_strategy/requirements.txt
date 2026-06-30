@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
+yfinance
+requests
+lxml
+tqdm
+jupyter
+ipykernel

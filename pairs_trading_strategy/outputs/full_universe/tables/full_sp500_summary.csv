@@ -1,0 +1,2 @@
+universe_source,requested_ticker_count,usable_ticker_count_after_cleaning,price_observations,tested_pairs,raw_5pct_pair_count,bh_10pct_pair_count,top_n_pair_count,max_tickers_cap_used,pair_test_limit_used,runtime_seconds
+local file: data/raw/sp500_tickers.csv,502,472,1761,111156,7360,11,10,,,10329.306
