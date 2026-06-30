@@ -1,8 +1,8 @@
 # Quant Projects
 
-Three quantitative-finance projects, each in its own folder. They share the same layout
+Three quantitative-finance projects. Each uses the same layout
 (`data/`, `notebooks/`, `src/`, `outputs/`, `reports/`, `README.md`,
-`requirements.txt`), and each ships executed notebooks, the figures and tables they
+`requirements.txt`) and ships executed notebooks, the figures and tables they
 produce, and a short written report. Each project has its own virtual environment and
 `requirements.txt`.
 
@@ -29,7 +29,7 @@ findings.
 
 ## Data
 
-The datasets are pulled at run time and are not committed to the repo (yfinance, the
+The datasets are downloaded at run time and are not committed to the repo (yfinance, the
 Kenneth French Data Library, and the Kaggle Home Credit competition). Each project's
 `data/README.md` explains how to obtain them. The small redistributable inputs, namely
 the Kenneth French factor files and the ticker universes, are committed where it makes
@@ -37,8 +37,4 @@ sense.
 
 ## What the conclusions say
 
-These are research exercises, not trading systems. The pairs and factor strategies are
-written up that way on purpose, and the credit model is a ranking model rather than a
-calibrated-probability one. A lot of the work is in the robustness checks (multiple-testing
-correction, transaction-cost stress, out-of-sample and walk-forward tests, calibration),
-and those checks are where the interesting negative results show up.
+These are research exercises, not trading systems. The robustness checks (multiple-testing correction, transaction-cost stress, out-of-sample and walk-forward tests, calibration) are where the strategies break down.
